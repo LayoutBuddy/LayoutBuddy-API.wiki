@@ -17,7 +17,11 @@ Gives general information about the API and the version.
 **public_key** (required): public key of the client
 
 ### Example response:
+```
+{
 
+}
+```
 
 
 ## GET /domain
