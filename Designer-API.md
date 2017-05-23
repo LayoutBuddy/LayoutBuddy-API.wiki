@@ -14,9 +14,9 @@ Gives general information about the API and the version.
 id, public_key
 
 ### Example response:
-`{`
-`result: "success"`
-`}`
+```{
+result: "success"`
+}```
 
 ## GET /domain
 
