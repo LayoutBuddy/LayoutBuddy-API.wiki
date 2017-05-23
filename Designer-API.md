@@ -16,7 +16,7 @@ id, public_key
 ### Example response:
 ```
 {
-result: "success"`
+	result: "success"
 }
 ```
 
