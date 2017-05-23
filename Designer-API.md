@@ -8,10 +8,20 @@ Endpoint:
 All parameters are passed as json payload in the POST body.
 Public key for authentication is passed as "Authentication" header.
 
+## GET /index
+
+Gives general information about the API and the version.
+
+### Parameters:
+none
+
+
+***
+
 
 ## POST /config
 
-Gives general information about the API and the version.
+Gives details about the product / configuration
 
 ### Parameters:
 **id** (required): id of configuration
@@ -30,6 +40,8 @@ curl -X POST \
 
 }
 ```
+
+***
 
 
 ## POST /domain
