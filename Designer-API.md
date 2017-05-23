@@ -13,6 +13,7 @@ Gives general information about the API and the version.
 
 ### Parameters:
 **id** (required): id of configuration
+
 **public_key** (required): public key of the client
 
 ### Example response:
@@ -23,6 +24,7 @@ Gives general information about the API and the version.
 
 ### Parameters:
 **domain** (required): the domain where the client is running in (e.g. demostore.layoutbuddy.com )
+
 **public_key** (required): public key of the client
 
 ### Example response:
