@@ -19,9 +19,9 @@ Gives general information about the API and the version.
 ### Example request:
 ```
 curl -X POST \
-  https://layoutbuddy.com/api/designer/domain \
-  -H 'Authentication: d7e64e440b67ce441841ffb19348ea0b2afe10d1' \
-  -d '{"domain": "mvp-space.com"}'
+  https://layoutbuddy.com/api/designer/config \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"id": "77125"}'
 ```
 
 ### Example response:
@@ -40,9 +40,9 @@ curl -X POST \
 ### Example request:
 ```
 curl -X POST \
-  https://layoutbuddy.com/api/designer/config \
-  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
-  -d '{"id": "77125"}'
+  https://layoutbuddy.com/api/designer/domain \
+  -H 'Authentication: d7e64e440b67ce441841ffb19348ea0b2afe10d1' \
+  -d '{"domain": "mvp-space.com"}'
 ```
 
 ### Example response:
