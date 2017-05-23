@@ -6,7 +6,7 @@ Endpoint:
 `https://layoutbuddy.com/api/designer`
 
 All parameters are passed as json payload in the POST body.
-Public key for authentication is passed as "authentication" header.
+Public key for authentication is passed as "Authentication" header.
 
 
 ## POST /config
