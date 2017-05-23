@@ -6,6 +6,7 @@ Endpoint:
 `https://layoutbuddy.com/api/designer`
 
 
+
 ## GET /config
 
 Gives general information about the API and the version.
@@ -14,11 +15,8 @@ Gives general information about the API and the version.
 id, public_key
 
 ### Example response:
-```
-{
-	result: "success"
-}
-```
+
+
 
 ## GET /domain
 
@@ -26,3 +24,8 @@ id, public_key
 public_key, domain
 
 ### Example response:
+```
+{
+	result: "success"
+}
+```
