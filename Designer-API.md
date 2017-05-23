@@ -12,7 +12,8 @@ Endpoint:
 Gives general information about the API and the version.
 
 ### Parameters:
-id, public_key
+id*: id of configuration
+public_key*: public key of the client
 
 ### Example response:
 
@@ -21,7 +22,8 @@ id, public_key
 ## GET /domain
 
 ### Parameters:
-public_key, domain
+domain*: the domain where the client is running in (e.g. demostore.layoutbuddy.com )
+public_key*: public key of the client
 
 ### Example response:
 ```
