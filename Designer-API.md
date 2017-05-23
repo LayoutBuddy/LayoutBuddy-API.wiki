@@ -14,9 +14,11 @@ Gives general information about the API and the version.
 id, public_key
 
 ### Example response:
-```{
+```
+{
 result: "success"`
-}```
+}
+```
 
 ## GET /domain
 
@@ -24,6 +26,3 @@ result: "success"`
 public_key, domain
 
 ### Example response:
-`{`
-`result: "success"`
-`}`
