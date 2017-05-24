@@ -8,6 +8,24 @@ Endpoint:
 All parameters are passed as json payload in the POST body.
 Public key for authentication is passed as "Authentication" header.
 
+Possible responses
+
+Error (400, 401, 403, 500)
+```
+{
+  "result": "error",
+  "message": "Error description"
+}
+```
+
+Success (200)
+```
+{
+  "result": "success"
+}
+```
+
+
 ## GET /index
 
 Gives general information about the API and the version.
