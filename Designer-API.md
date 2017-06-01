@@ -118,3 +118,47 @@ curl -X POST \
 	xml: "..."
 }
 ```
+
+***
+
+
+## POST /save
+
+Saves the xml of a layout and returns a unique layout id (uid)
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+**uid** (required): the unique ID of the layout (passed via embed code)
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/load \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"uid": "il4plaithj"}'
+
+
+curl -X POST \
+  https://layoutbuddy.com/api/designer/save \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{
+"domain": "test.com",
+"base64jpg": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ...9oADAMBAAIRAxEAPwD/AD/6AP/Z",
+"xml":"<layout />",
+"currency": "EUR",
+"price":"19.99"
+}'
+```
+
+### Example response:
+```
+{
+	result: "success",
+	uid: "il4plaithj"
+}
+```
+
+
+
