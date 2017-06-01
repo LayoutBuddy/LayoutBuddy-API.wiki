@@ -131,9 +131,13 @@ Saves the xml of a layout and returns a unique layout id (uid)
 
 ### Parameters:
 **xml** (required): the actual layout definition
+
 **base64jpg** (required): a preview of the canvase as base64 encoded jpg (dataToUrl)
+
 **domain** (required): the domain from where the layout has been designed
+
 **currency** (required): the currency as ISO 3 code
+
 **price** (required): the price of the total product (to be verfied on the server)
 
 ### Example request:
