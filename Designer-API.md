@@ -67,6 +67,9 @@ curl -X POST \
 
 ## POST /domain
 
+### Headers:
+**Authentication** (required): public key
+
 ### Parameters:
 **domain** (required): the domain where the client is running in (e.g. demostore.layoutbuddy.com )
 
@@ -90,20 +93,24 @@ curl -X POST \
 
 ## POST /load
 
+### Headers:
+**Authentication** (required): public key
+
 ### Parameters:
-**domain** (required): the domain where the client is running in (e.g. demostore.layoutbuddy.com )
+**uid** (required): the unique ID of the layout (passed via embed code)
 
 ### Example request:
 ```
 curl -X POST \
   https://layoutbuddy.com/api/designer/domain \
   -H 'Authentication: d7e64e440b67ce441841ffb19348ea0b2afe10d1' \
-  -d '{"domain": "mvp-space.com"}'
+  -d '{"uid": "xi83h27dsd"}'
 ```
 
 ### Example response:
 ```
 {
-	result: "success"
+	result: "success",
+	xml: ""
 }
 ```
