@@ -41,6 +41,9 @@ none
 
 Gives details about the product / configuration
 
+### Headers:
+**Authentication** (required): public key
+
 ### Parameters:
 **id** (required): id of configuration
 
@@ -63,6 +66,29 @@ curl -X POST \
 
 
 ## POST /domain
+
+### Parameters:
+**domain** (required): the domain where the client is running in (e.g. demostore.layoutbuddy.com )
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/domain \
+  -H 'Authentication: d7e64e440b67ce441841ffb19348ea0b2afe10d1' \
+  -d '{"domain": "mvp-space.com"}'
+```
+
+### Example response:
+```
+{
+	result: "success"
+}
+```
+
+***
+
+
+## POST /load
 
 ### Parameters:
 **domain** (required): the domain where the client is running in (e.g. demostore.layoutbuddy.com )
