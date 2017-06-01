@@ -106,7 +106,7 @@ Returns the xml of a layout, that should be opened by the editor
 ### Example request:
 ```
 curl -X POST \
-  https://layoutbuddy.com/api/designer/domain \
+  https://layoutbuddy.com/api/designer/load \
   -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
   -d '{"uid": "il4plaithj"}'
 ```
