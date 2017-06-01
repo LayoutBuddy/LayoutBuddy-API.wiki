@@ -67,6 +67,8 @@ curl -X POST \
 
 ## POST /domain
 
+Verfies the domain for the particular user
+
 ### Headers:
 **Authentication** (required): public key
 
@@ -93,6 +95,8 @@ curl -X POST \
 
 ## POST /load
 
+Returns the xml of a layout, that should be opened by the editor
+
 ### Headers:
 **Authentication** (required): public key
 
@@ -103,14 +107,14 @@ curl -X POST \
 ```
 curl -X POST \
   https://layoutbuddy.com/api/designer/domain \
-  -H 'Authentication: d7e64e440b67ce441841ffb19348ea0b2afe10d1' \
-  -d '{"uid": "xi83h27dsd"}'
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"uid": "il4plaithj"}'
 ```
 
 ### Example response:
 ```
 {
 	result: "success",
-	xml: ""
+	xml: "..."
 }
 ```
