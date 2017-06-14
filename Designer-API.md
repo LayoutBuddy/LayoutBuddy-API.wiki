@@ -162,5 +162,35 @@ curl -X POST \
 }
 ```
 
+***
 
 
+## POST /upload
+
+Uploads an image, that will be processed by the server and returns a small version for layouting
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters (NOT AS JSON PAYLOAD, BUT POST PARAM):
+**type** (required): the file type (jpg, png, pdf)
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/upload \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -F file=@DEMOFILE.jpg \
+  -F type=jpg
+```
+
+### Example response:
+```
+{
+	result: "success",
+	scalefactor: 4.5,
+	original: "pictures/upload/org2/o/x/oxwgh2ygqqot9tbu6jcz.jpg",
+	preview: "pictures/upload/prv2/o/x/oxwgh2ygqqot9tbu6jcz.jpg",
+	path: "https://s3-eu-west-1.amazonaws.com/tool.layoutbuddy.com/"
+}
+```
