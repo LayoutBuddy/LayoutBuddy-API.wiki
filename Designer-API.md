@@ -187,10 +187,10 @@ curl -X POST \
 ### Example response:
 ```
 {
-	result: "success",
-	scalefactor: 4.5,
-	original: "pictures/upload/org2/o/x/oxwgh2ygqqot9tbu6jcz.jpg",
-	preview: "pictures/upload/prv2/o/x/oxwgh2ygqqot9tbu6jcz.jpg",
-	path: "https://s3-eu-west-1.amazonaws.com/tool.layoutbuddy.com/"
+	"result": "success",
+	"scalefactor": 4.5,
+	"original": "pictures/upload/org2/m/f/mfar4wjt2zba9jbb05xf.jpg",
+	"preview": "pictures/upload/prv2/m/f/mfar4wjt2zba9jbb05xf.jpg",
+	"path": "https://s3-eu-west-1.amazonaws.com/tool.layoutbuddy.com/"
 }
 ```
