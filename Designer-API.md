@@ -58,7 +58,328 @@ curl -X POST \
 ### Example response:
 ```
 {
-
+    "addons": {
+        "advertisement": {
+            "active": true,
+            "original": "https://tool.layoutbuddy.com/media/users/sponsor_image/919906b03eb1e41020f7f862493e9e78.jpg",
+            "preview": "https://tool.layoutbuddy.com/media/users/sponsor_image/919906b03eb1e41020f7f862493e9e78-s.jpg",
+            "discount": 10
+        },
+        "extlink": {
+            "active": false,
+            "label": " Size Chart",
+            "url": "asd"
+        },
+        "eyelets": {
+            "active": true,
+            "fixed": "0",
+            "margin": 2.5,
+            "pdfmarker": true,
+            "price": 1
+        },
+        "hollowseam": {
+            "active": true,
+            "pdfmarker": true,
+            "price": 6,
+            "seam_allowance": 18
+        },
+        "infobar": {
+            "active": true
+        },
+        "materials": {
+            "item_0": {
+                "labels": {
+                    "en_US": "Banner Light (550g/qm)"
+                },
+                "shortcut": "BL",
+                "price": 22.95,
+                "fixedprices": {
+                    "item_0": null,
+                    "item_1": null
+                },
+                "selected": "1"
+            },
+            "item_1": {
+                "labels": {
+                    "en_US": "Banner Heavy (700g/qm)"
+                },
+                "shortcut": "BH",
+                "price": 27.95,
+                "fixedprices": {
+                    "item_0": null,
+                    "item_1": null
+                }
+            },
+            "item_2": {
+                "labels": {
+                    "en_US": "Mesh (Netzplane 320g/qm)"
+                },
+                "shortcut": "BM",
+                "price": 24.95,
+                "fixedprices": {
+                    "item_0": null,
+                    "item_1": null
+                }
+            }
+        },
+        "options": {
+            "set_0": {
+                "item_0": {
+                    "labels": {
+                        "en_US": "No data check"
+                    },
+                    "shortcut": "ND",
+                    "price": 0,
+                    "qmprice": 0,
+                    "selected": "1"
+                },
+                "item_1": {
+                    "labels": {
+                        "en_US": "With data check"
+                    },
+                    "shortcut": "WD",
+                    "price": 10,
+                    "qmprice": 0
+                }
+            }
+        },
+        "quantity": {
+            "active": true,
+            "images_calculate_once": true,
+            "maximum": 99999,
+            "selected": 1,
+            "tierprice": {
+                "item_0": {
+                    "quantity": 5,
+                    "discount": 5
+                },
+                "item_1": {
+                    "quantity": 10,
+                    "discount": 10
+                }
+            },
+            "tierpricetype": "qty"
+        },
+        "strengthening": {
+            "active": true,
+            "pdfmarker": true,
+            "price": 1.5,
+            "seam_allowance": 4
+        }
+    },
+    "clips": {
+        "colors": {
+            "default": "#ffffff",
+            "palette": {
+                "item_0": {
+                    "name": "Dunkel",
+                    "value": "#7a2427",
+                    "cmyk": null
+                },
+                "item_1": {
+                    "name": "Mittel",
+                    "value": "#d3212a",
+                    "cmyk": null
+                },
+                "item_2": {
+                    "name": "Hell",
+                    "value": "#fb4558",
+                    "cmyk": null
+                },
+                "item_3": {
+                    "name": "Pastell",
+                    "value": "#ff9fae",
+                    "cmyk": null
+                },
+                "item_4": {
+                    "name": "Weiss",
+                    "value": "#ffffff",
+                    "cmyk": null
+                }
+            },
+            "type": "1"
+        }
+    },
+    "images": {
+        "clips": {
+            "active": true,
+            "highlight": false
+        },
+        "fotolia": {
+            "active": true,
+            "basetag": "strand",
+            "max_credits": 12,
+            "price": 9.99,
+            "qualitycheck": false
+        },
+        "optimal_dpi": 80,
+        "upload": {
+            "active": true,
+            "formats": {
+                "jpg": true,
+                "pdf": true,
+                "png": true
+            }
+        }
+    },
+    "result": {
+        "calculation": {
+            "basePrice": 10,
+            "minX": 50,
+            "minY": 50,
+            "setupPrice": 5,
+            "stepX": 25,
+            "stepY": 25,
+            "type": "linear"
+        },
+        "quantity": {
+            "fixedvalues": false
+        }
+    },
+    "templates": {
+        "colors": {
+            "default": "#ffffff",
+            "palette": {
+                "item_0": {
+                    "name": "Dunkel",
+                    "value": "#7a2427",
+                    "cmyk": null
+                },
+                "item_1": {
+                    "name": "Mittel",
+                    "value": "#d3212a",
+                    "cmyk": null
+                },
+                "item_2": {
+                    "name": "Hell",
+                    "value": "#fb4558",
+                    "cmyk": null
+                },
+                "item_3": {
+                    "name": "Pastell",
+                    "value": "#ff9fae",
+                    "cmyk": null
+                },
+                "item_4": {
+                    "name": "Weiss",
+                    "value": "#ffffff",
+                    "cmyk": null
+                }
+            },
+            "transparent": false,
+            "type": "1"
+        },
+        "gallery": {
+            "active": true,
+            "items": {
+                "item_0": "a9594500a1",
+                "item_1": "cabdd0e43d",
+                "item_2": "79f4ee0c7d",
+                "item_3": "6d2279bbcd",
+                "item_4": "53d2abca88",
+                "item_5": "408883ef82"
+            }
+        },
+        "instant": {
+            "scale": false
+        },
+        "sizes": {
+            "customsize": true,
+            "formats": {
+                "item_0": {
+                    "width": 85.4,
+                    "height": 203,
+                    "labels": {
+                        "en_US": "(85,40 x 203,00)"
+                    }
+                },
+                "item_1": {
+                    "width": 100,
+                    "height": 150,
+                    "labels": {
+                        "en_US": "(100,00 x 150,00)"
+                    }
+                }
+            },
+            "height": 100,
+            "maxHeight": 17000,
+            "maxWidth": 12000,
+            "minHeight": 20,
+            "minWidth": 20,
+            "nolandscape": false,
+            "showdin": true,
+            "sizestep": 0.01,
+            "width": 200
+        }
+    },
+    "text": {
+        "colors": {
+            "default": "#ffffff",
+            "palette": {
+                "item_0": {
+                    "name": "Dunkel",
+                    "value": "#7a2427",
+                    "cmyk": null
+                },
+                "item_1": {
+                    "name": "Mittel",
+                    "value": "#d3212a",
+                    "cmyk": null
+                },
+                "item_2": {
+                    "name": "Hell",
+                    "value": "#fb4558",
+                    "cmyk": null
+                },
+                "item_3": {
+                    "name": "Pastell",
+                    "value": "#ff9fae",
+                    "cmyk": null
+                },
+                "item_4": {
+                    "name": "Weiss",
+                    "value": "#ffffff",
+                    "cmyk": null
+                }
+            },
+            "type": "1"
+        },
+        "fonts": {
+            "enableall": true,
+            "enabled": ""
+        },
+        "max_size": 1000,
+        "min_size": 0
+    },
+    "settings": {
+        "shippingpage_url": "/lieferung/",
+        "language_default": "en_US",
+        "currency_code": "EUR",
+        "currency_symbol": "€",
+        "currencies": {
+            "AUD": "AU$",
+            "DKK": "Dkr",
+            "EEK": "Ekr",
+            "EUR": "€",
+            "ISK": "Ikr",
+            "CAD": "CA$",
+            "LVL": "Ls",
+            "MAD": "MAD",
+            "MXN": "MXN",
+            "NOK": "Nkr",
+            "GBP": "£",
+            "BRL": "R$",
+            "RUB": "RUB",
+            "ILS": "₪",
+            "SEK": "SEK",
+            "CHF": "Fr.",
+            "SKK": "Sk",
+            "CZK": "Kč",
+            "USD": "$",
+            "PLN": "zł"
+        },
+        "clipslightbackground": true
+    }
 }
 ```
 
