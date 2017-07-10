@@ -56,6 +56,8 @@ curl -X POST \
 ```
 
 ### Example response:
+Detailed explanation
+[https://docs.google.com/document/d/1BIE8o3YxFpPZ6hxvp4azXf5E47Z6sPpPPZtYP9XCBHM/edit](https://docs.google.com/document/d/1BIE8o3YxFpPZ6hxvp4azXf5E47Z6sPpPPZtYP9XCBHM/edit)
 ```
 {
     "addons": {
