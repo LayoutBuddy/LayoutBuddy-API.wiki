@@ -143,23 +143,6 @@ curl -X POST \
                 }
             }
         },
-        "quantity": {
-            "active": true,
-            "images_calculate_once": true,
-            "maximum": 99999,
-            "selected": 1,
-            "tierprice": {
-                "item_0": {
-                    "quantity": 5,
-                    "discount": 5
-                },
-                "item_1": {
-                    "quantity": 10,
-                    "discount": 10
-                }
-            },
-            "tierpricetype": "qty"
-        },
         "strengthening": {
             "active": true,
             "pdfmarker": true,
@@ -233,6 +216,21 @@ curl -X POST \
             "type": "linear"
         },
         "quantity": {
+            "active": true,
+            "images_calculate_once": true,
+            "maximum": 99999,
+            "selected": 1,
+            "tierprice": {
+                "item_0": {
+                    "quantity": 5,
+                    "discount": 5
+                },
+                "item_1": {
+                    "quantity": 10,
+                    "discount": 10
+                }
+            },
+            "tierpricetype": "qty",
             "fixedvalues": false
         }
     },
