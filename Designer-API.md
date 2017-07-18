@@ -416,7 +416,7 @@ curl -X POST \
 
 ## POST /load
 
-Returns the xml of a layout, that should be opened by the editor
+Returns the layoutJSON of a layout, that should be opened by the editor
 
 ### Headers:
 **Authentication** (required): public key
@@ -436,7 +436,7 @@ curl -X POST \
 ```
 {
 	result: "success",
-	xml: "..."
+	layoutJSON: "..."
 }
 ```
 
@@ -451,7 +451,7 @@ Saves the xml of a layout and returns a unique layout id (uid)
 **Authentication** (required): public key
 
 ### Parameters:
-**xml** (required): the actual layout definition
+**layoutJSON** (required): the actual layout definition
 
 **base64jpg** (required): a preview of the canvase as base64 encoded jpg (dataToUrl)
 
@@ -469,7 +469,7 @@ curl -X POST \
   -d '{
 "domain": "test.com",
 "base64jpg": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ...9oADAMBAAIRAxEAPwD/AD/6AP/Z",
-"xml":"<layout />",
+"layoutJSON":"...",
 "currency": "EUR",
 "price":"19.99"
 }'
