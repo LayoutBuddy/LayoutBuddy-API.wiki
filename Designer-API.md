@@ -517,7 +517,7 @@ curl -X POST \
 ```
 
 
-
+***
 
 
 ## POST /fotoliasearch
@@ -530,8 +530,11 @@ Returns a list of results of images for q query from fotola
 ### Parameters:
 
 **configId** (required): the configuration ID
+
 **language** (required): the language code (e.g. "en_US")
+
 **query** (required): the search query
+
 **offset** (required): the paging offset
 
 ### Example request:
