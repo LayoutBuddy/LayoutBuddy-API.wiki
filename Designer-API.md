@@ -515,3 +515,75 @@ curl -X POST \
 	"path": "https://s3-eu-west-1.amazonaws.com/tool.layoutbuddy.com/"
 }
 ```
+
+
+
+
+
+## POST /fotoliasearch
+
+Returns a list of results of images for q query from fotola
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+
+**configId** (required): the configuration ID
+**language** (required): the language code (e.g. "en_US")
+**query** (required): the search query
+**offset** (required): the paging offset
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/fotoliasearch \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"language": "en_US", "configId": 4, "query": "beach", "offset": 0}'
+```
+
+### Example response:
+```
+{
+    "result": "success",
+    "data": {
+        "count": 2577212,
+        "items": [
+            {
+                "id": 163812214,
+                "label": "Strand Dünen - Panorama",
+                "thumbnail": "https://t1.ftcdn.net/jpg/01/63/81/22/110_F_163812214_qx8B4uVt5E1wbSkrN9jTunMcJwHiGQ6x.jpg",
+                "preview": "https://t1.ftcdn.net/jpg/01/63/81/22/400_F_163812214_qx8B4uVt5E1wbSkrN9jTunMcJwHiGQ6x.jpg",
+                "license": "XL",
+                "price": 10
+            },
+            {
+                "id": 165604948,
+                "label": "Beautiful happy slender woman at sea",
+                "thumbnail": "https://t2.ftcdn.net/jpg/01/65/60/49/110_F_165604948_0NsXG8KGWEkYElOMXsncQQlFcyDIBXs2.jpg",
+                "preview": "https://t2.ftcdn.net/jpg/01/65/60/49/400_F_165604948_0NsXG8KGWEkYElOMXsncQQlFcyDIBXs2.jpg",
+                "license": "XL",
+                "price": 10
+            },
+            {
+                "id": 122827044,
+                "label": "Festival Event Party with Hipster People Blurred Background",
+                "thumbnail": "https://t1.ftcdn.net/jpg/01/22/82/70/110_F_122827044_LSxvWrDHRSSwETHmhMboUzdanyjtNN2Y.jpg",
+                "preview": "https://t1.ftcdn.net/jpg/01/22/82/70/400_F_122827044_LSxvWrDHRSSwETHmhMboUzdanyjtNN2Y.jpg",
+                "license": "XL",
+                "price": 10
+            },
+            {
+                "id": 164646695,
+                "label": "african penguin on Boulders beach in Cape Town, South Africa",
+                "thumbnail": "https://t1.ftcdn.net/jpg/01/64/64/66/110_F_164646695_4wQ40W0gI70n3WCvuwuzsHlibr18OvhJ.jpg",
+                "preview": "https://t1.ftcdn.net/jpg/01/64/64/66/400_F_164646695_4wQ40W0gI70n3WCvuwuzsHlibr18OvhJ.jpg",
+                "license": "XL",
+                "price": 10
+            }
+        ]
+    }
+}
+```
+
+***
