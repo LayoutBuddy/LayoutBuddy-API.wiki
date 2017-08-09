@@ -590,3 +590,84 @@ curl -X POST \
 ```
 
 ***
+
+
+
+
+## POST /fotoliadetails
+
+Returns details for a fotolia image
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+
+**language** (required): the language code (e.g. "en_US")
+
+**imageId** (required): the ID of the fotolia image
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/fotoliadetails \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"language": "en_US", "imageId": 163812214}'
+```
+
+### Example response:
+```
+{
+    "result": "success",
+    "data": {
+        "id": 163812214,
+        "preview": "http://t1.ftcdn.net/jpg/01/63/81/22/400_F_163812214_qx8B4uVt5E1wbSkrN9jTunMcJwHiGQ6x.jpg",
+        "title": "Strand Dünen - Panorama",
+        "creator_name": "ExQuisine",
+        "keywords": [
+            "nordsee",
+            "ostsee",
+            "düne",
+            "sand",
+            "gras",
+            "reisen",
+            "beschaulichkeit",
+            "sandstrand",
+            "seegras",
+            "sommer",
+            "sommerferien",
+            "stranden",
+            "gull",
+            "vogel",
+            "tourismus",
+            "urlaub",
+            "straßen",
+            "düne",
+            "entspannung",
+            "erholung",
+            "urlaub",
+            "gesundheit",
+            "hintergrund",
+            "küste",
+            "meer",
+            "ocean view",
+            "strandkorb",
+            "landschaft",
+            "wind",
+            "camping",
+            "naturschutz",
+            "naturschutzgebiet",
+            "kur",
+            "kurort"
+        ],
+        "extended": 1,
+        "extended_price": 100,
+        "license": "XL",
+        "price": 10,
+        "height": 1800,
+        "width": 6000
+    }
+}
+```
+
+***
