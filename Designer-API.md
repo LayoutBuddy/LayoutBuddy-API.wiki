@@ -671,3 +671,92 @@ curl -X POST \
 ```
 
 ***
+
+
+
+## POST /fotoliacategories
+
+Returns details for a fotolia image
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+
+**language** (required): the language code (e.g. "en_US")
+
+**category** (optional): a category ID to get subcategories (leave empty for root)
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/fotoliacategories \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"language": "en_US"}'
+```
+
+### Example response:
+```
+{
+    "result": "success",
+    "data": [
+        {
+            "id": 1000000,
+            "name": "Landscapes",
+            "count": 55
+        },
+        {
+            "id": 2000000,
+            "name": "Architecture",
+            "count": 62
+        },
+        {
+            "id": 3000000,
+            "name": "People",
+            "count": 64
+        },
+        {
+            "id": 4000000,
+            "name": "Fauna & Flora",
+            "count": 21
+        },
+        {
+            "id": 5000000,
+            "name": "Objects",
+            "count": 105
+        },
+        {
+            "id": 6000000,
+            "name": "Transportation",
+            "count": 33
+        },
+        {
+            "id": 7000000,
+            "name": "Food & Drink",
+            "count": 37
+        },
+        {
+            "id": 8000000,
+            "name": "Sports & Leisure",
+            "count": 27
+        },
+        {
+            "id": 9000000,
+            "name": "Backgrounds & Textures",
+            "count": 21
+        },
+        {
+            "id": 10000000,
+            "name": "Abstract",
+            "count": 11
+        },
+        {
+            "id": 99000000,
+            "name": "Other",
+            "count": 7
+        }
+    ]
+}
+```
+
+***
