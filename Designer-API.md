@@ -537,6 +537,8 @@ Returns a list of results of images for q query from fotola
 
 **offset** (required): the paging offset
 
+**category** (optional): a category ID to limit the query to (leave empty for all categories)
+
 ### Example request:
 ```
 curl -X POST \
