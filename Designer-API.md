@@ -703,59 +703,69 @@ curl -X POST \
     "result": "success",
     "data": [
         {
-            "id": 1000000,
-            "name": "Landscapes",
-            "count": 55
+            "id": 1001000,
+            "name": "City",
+            "subcategories": 7
         },
         {
-            "id": 2000000,
-            "name": "Architecture",
-            "count": 62
+            "id": 1002000,
+            "name": "Village",
+            "subcategories": 0
         },
         {
-            "id": 3000000,
-            "name": "People",
-            "count": 64
+            "id": 1003000,
+            "name": "Countryside",
+            "subcategories": 5
         },
         {
-            "id": 4000000,
-            "name": "Fauna & Flora",
-            "count": 21
+            "id": 1004000,
+            "name": "Mountain",
+            "subcategories": 6
         },
         {
-            "id": 5000000,
-            "name": "Objects",
-            "count": 105
+            "id": 1005000,
+            "name": "Island",
+            "subcategories": 0
         },
         {
-            "id": 6000000,
-            "name": "Transportation",
-            "count": 33
+            "id": 1006000,
+            "name": "Desert",
+            "subcategories": 4
         },
         {
-            "id": 7000000,
-            "name": "Food & Drink",
-            "count": 37
+            "id": 1007000,
+            "name": "Water",
+            "subcategories": 9
         },
         {
-            "id": 8000000,
-            "name": "Sports & Leisure",
-            "count": 27
+            "id": 1008000,
+            "name": "Sky",
+            "subcategories": 4
         },
         {
-            "id": 9000000,
-            "name": "Backgrounds & Textures",
-            "count": 21
+            "id": 1009000,
+            "name": "Underwater",
+            "subcategories": 0
         },
         {
-            "id": 10000000,
-            "name": "Abstract",
-            "count": 11
+            "id": 1010000,
+            "name": "Natural Landscape",
+            "subcategories": 0
         },
         {
-            "id": 99000000,
+            "id": 1011000,
+            "name": "Natural Disasters",
+            "subcategories": 7
+        },
+        {
+            "id": 1012000,
+            "name": "Bird's Eye View",
+            "subcategories": 0
+        },
+        {
+            "id": 1100000,
             "name": "Other",
-            "count": 7
+            "subcategories": 0
         }
     ]
 }
