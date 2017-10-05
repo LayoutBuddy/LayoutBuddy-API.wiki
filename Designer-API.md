@@ -806,13 +806,79 @@ curl -X POST \
     "data": [
         {
             "name": "Home",
-            "id": "17",
+            "id": "313",
             "price": 0
         },
         {
             "name": "Interior",
-            "id": "10",
+            "id": "312",
             "price": 9.99
+        }
+    ]
+}
+```
+
+***
+
+
+
+
+
+## POST /clipspictures
+
+Returns a list of pictures of a cagegory
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+
+**category** (required): the category ID
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/clipspictures \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"category": 313}'
+```
+
+### Example response:
+```
+{
+    "result": "success",
+    "data": [
+        {
+            "isVector": false,
+            "preview": "media/users/picture_filename/500/6147b916a4b6bd18f4c3b4bbe31f96bf.jpg",
+            "thumbnail": "media/users/picture_filename/100/6147b916a4b6bd18f4c3b4bbe31f96bf.jpg",
+            "original": "media/users/picture_filename/org/6147b916a4b6bd18f4c3b4bbe31f96bf.jpg",
+            "label": "_MG_1060",
+            "path": "https://tool.layoutbuddy.com/"
+        },
+        {
+            "isVector": false,
+            "preview": "media/users/picture_filename/500/920920fe1a546a606858676c241dda3d.jpg",
+            "thumbnail": "media/users/picture_filename/100/920920fe1a546a606858676c241dda3d.jpg",
+            "original": "media/users/picture_filename/org/920920fe1a546a606858676c241dda3d.jpg",
+            "label": "_MG_1061",
+            "path": "https://tool.layoutbuddy.com/"
+        },
+        {
+            "isVector": false,
+            "preview": "media/users/picture_filename/500/49f2bb459f2cc44e2a000a57abe84991.jpg",
+            "thumbnail": "media/users/picture_filename/100/49f2bb459f2cc44e2a000a57abe84991.jpg",
+            "original": "media/users/picture_filename/org/49f2bb459f2cc44e2a000a57abe84991.jpg",
+            "label": "_MG_5379",
+            "path": "https://tool.layoutbuddy.com/"
+        },
+        {
+            "isVector": false,
+            "preview": "media/users/picture_filename/500/43325358af456fb7bf13c94386758d3b.jpg",
+            "thumbnail": "media/users/picture_filename/100/43325358af456fb7bf13c94386758d3b.jpg",
+            "original": "media/users/picture_filename/org/43325358af456fb7bf13c94386758d3b.jpg",
+            "label": "_MG_5382",
+            "path": "https://tool.layoutbuddy.com/"
         }
     ]
 }
