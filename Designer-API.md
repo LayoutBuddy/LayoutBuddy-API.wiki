@@ -544,7 +544,7 @@ Returns a list of results of images for q query from fotola
 curl -X POST \
   https://layoutbuddy.com/api/designer/fotoliasearch \
   -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
-  -d '{"language": "en_US", "configId": 4, "query": "beach", "offset": 0}'
+  -d '{"language": "en_US", "configId": 77125, "query": "beach", "offset": 0}'
 ```
 
 ### Example response:
@@ -766,6 +766,53 @@ curl -X POST \
             "id": 1100000,
             "name": "Other",
             "subcategories": 0
+        }
+    ]
+}
+```
+
+***
+
+
+
+
+
+
+
+
+## POST /clipscategories
+
+Returns a list of clip categories
+
+### Headers:
+**Authentication** (required): public key
+
+### Parameters:
+
+**configId** (required): the configuration ID
+
+### Example request:
+```
+curl -X POST \
+  https://layoutbuddy.com/api/designer/clipscategories \
+  -H 'Authentication: a02e31a9b2fa1484f6d398fc70f3afa9' \
+  -d '{"configId": 77125}'
+```
+
+### Example response:
+```
+{
+    "result": "success",
+    "data": [
+        {
+            "name": "Home",
+            "id": "17",
+            "price": 0
+        },
+        {
+            "name": "Interior",
+            "id": "10",
+            "price": 9.99
         }
     ]
 }
